@@ -1,6 +1,6 @@
 ## Planning and Execution
 
-During planning, countries can issue various orders, such as moving units, queuing production, starting research, writing / responding to messages, etc...
+During planning, countries can issue various orders, such as moving units, queuing production, starting research, etc...
 
 When all countries submit their orders, the game then executes all of them simultaneously.
 
