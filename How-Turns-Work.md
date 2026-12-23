@@ -1,11 +1,8 @@
-## Planning and resolution
+## Planning and Execution
 
-During planning, countries can issue unit orders, queue production,
-start research, and write diplomatic messages. Each system uses the
-turn in a different way. A movement order can lead to a battle during
-resolution. A building or research project can progress over several
-turns. A diplomatic proposal can still be waiting for a reply when
-planning begins again.
+During planning, countries can issue various orders, such as moving units, queuing production, starting research, writing / responding to messages, etc...
+
+When all countries submit their orders, the game then executes all of them simultaneously.
 
 ## When plans interact
 
@@ -14,8 +11,3 @@ Each country plans its move independently. When the game processes
 the orders, the two moves can bring the units into combat. The result
 depends on what both countries ordered and what happens during
 resolution.
-
-See [The Map and Scenarios](https://github.com/GitGetGot415/Greater-Diplomacy-5/wiki/The-Map-and-Scenarios)
-for what can change on the map, or
-[Diplomacy and AI](https://github.com/GitGetGot415/Greater-Diplomacy-5/wiki/Diplomacy-and-AI)
-for how messages and replies pass between turns.
