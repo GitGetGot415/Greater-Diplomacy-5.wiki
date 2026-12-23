@@ -1,9 +1,10 @@
 # Greater Diplomacy 5
 
-Greater Diplomacy 5 is an open-source, turn-based grand strategy game.
-Countries make decisions about their territory, economy, armed forces,
-and relations with other countries. Their decisions shape what happens
-when the game processes the turn.
+Greater Diplomacy 5 is an open-source, turn-based grand strategy game. This Wiki aims to provide information about how the game works.
+
+Right now this wiki is very barebones, but it still contains some useful information.
+
+Shouldn't take too long to read...
 
 ## How the game works
 
