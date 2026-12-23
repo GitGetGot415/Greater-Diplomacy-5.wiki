@@ -23,8 +23,3 @@ to proposals. An optional language model can take part in diplomatic
 decisions when enabled. The game's rules determine which actions
 are available, and AI countries use the same message timing as
 player-controlled countries.
-
-See [How Turns Work](https://github.com/GitGetGot415/Greater-Diplomacy-5/wiki/How-Turns-Work)
-for the turn structure and
-[The Map and Scenarios](https://github.com/GitGetGot415/Greater-Diplomacy-5/wiki/The-Map-and-Scenarios)
-for how diplomatic decisions affect movement and territory.
