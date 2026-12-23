@@ -1,7 +1,6 @@
-A turn has a planning period and a period when the game processes
-those plans. Each country makes decisions based on the world it can
-see during planning. The game then resolves orders for the same turn
-and updates the shared world.
+A turn is split into two parts:
+- Planning (each country makes decisions based on the world it can see)
+- Processing (the game then resolves orders for the same turn and updates the world)
 
 ## Planning and resolution
 
