@@ -1,6 +1,7 @@
 # Greater Diplomacy 5
 
 Greater Diplomacy 5 is an open-source, turn-based grand strategy game.
+
 Right now this wiki is very barebones, but it still contains some useful information.
 Shouldn't take too long to read...
 
