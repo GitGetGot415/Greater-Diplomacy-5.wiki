@@ -8,7 +8,6 @@ when the game processes the turn.
 ## How the game works
 
 - [How Turns Work](https://github.com/GitGetGot415/Greater-Diplomacy-5/wiki/How-Turns-Work) covers when orders take effect and how different countries' plans interact.
-- [The Map and Scenarios](https://github.com/GitGetGot415/Greater-Diplomacy-5/wiki/The-Map-and-Scenarios) covers what provinces represent and how scenarios set up different starting worlds.
 - [Economy, Production, and Research](https://github.com/GitGetGot415/Greater-Diplomacy-5/wiki/Economy-Production-and-Research) covers how countries earn resources, build units and buildings, and unlock new options.
 - [Diplomacy and AI](https://github.com/GitGetGot415/Greater-Diplomacy-5/wiki/Diplomacy-and-AI) covers how proposals and replies move between countries and how AI-controlled countries take part.
 
