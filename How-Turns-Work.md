@@ -1,7 +1,3 @@
-A turn is split into two parts:
-- Planning (each country makes decisions based on the world it can see)
-- Processing (the game then resolves orders for the same turn and updates the world)
-
 ## Planning and resolution
 
 During planning, countries can issue unit orders, queue production,
